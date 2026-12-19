@@ -1,0 +1,7 @@
+"id_azienda";"azienda";"tipo_contatto";"nominativo";"ruolo_o_tipologia";"email";"telefono"
+1;"Ostracon S.p.A.";"responsabile interno";"Andrea Lamanna";"Responsabile IT";"andrea.lamanna@ostracon.it";"+39 011 1829957"
+1;"Ostracon S.p.A.";"responsabile interno";"Matteo Morelli";"Referente sicurezza";"matteo.morelli@ostracon.it";"+39 011 8465395"
+1;"Ostracon S.p.A.";"fornitore";"Cloud Trinity S.p.A.";"cloud e hosting";"supporto@cloudtrinity.it";NULL
+1;"Ostracon S.p.A.";"fornitore";"NetFusion S.r.l.";"sicurezza gestita";"soc@netfusion.it";NULL
+1;"Ostracon S.p.A.";"fornitore";"Robotics Systems S.r.l.";"manutenzione";"assistenza@roboticssystem.it";NULL
+1;"Ostracon S.p.A.";"fornitore";"Telecom Connect S.p.A.";"connettivita";"business@telecomconnect.it";NULL

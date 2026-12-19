@@ -1,0 +1,4 @@
+"id_azienda";"azienda";"id_servizio";"nome_servizio";"categoria_servizio";"criticita_servizio";"stato_servizio";"descrizione";"responsabile";"n_asset";"n_fornitori"
+3;"Elios S.r.l.";8;"Produzione e controllo linea";"operativo";"alta";"attivo";"Gestione e monitoraggio della linea di produzione";"Davide Imperato";2;1
+3;"Elios S.r.l.";9;"Gestione ordini e magazzino";"amministrativo";"media";"attivo";"Acquisizione ordini e gestione delle scorte";"Sandra Pertini";2;2
+3;"Elios S.r.l.";10;"Presenza online";"commerciale";"bassa";"attivo";"Sito web e comunicazione verso i clienti";"Sandra Pertini";1;1

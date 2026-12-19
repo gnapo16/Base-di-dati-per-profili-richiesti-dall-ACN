@@ -1,0 +1,4 @@
+"id_azienda";"azienda";"id_asset";"nome_asset";"categoria_asset";"criticita_asset";"descrizione";"stato_asset";"responsabile";"email_responsabile"
+2;"Clinica San Giovanni S.p.A.";6;"Cartella clinica";"software";"alta";"Applicativo per la gestione delle cartelle cliniche";"attivo";"Paolo Latini";"paolo.latini@clinicasangiovanni.it"
+2;"Clinica San Giovanni S.p.A.";7;"Server diagnostica";"hardware";"alta";"Archiviazione e consultazione delle immagini diagnostiche";"attivo";"Paolo Latini";"paolo.latini@clinicasangiovanni.it"
+2;"Clinica San Giovanni S.p.A.";9;"Referti";"dati";"alta";"Archivio digitale dei referti dei pazienti";"attivo";"Paolo Latini";"paolo.latini@clinicasangiovanni.it"

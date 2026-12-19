@@ -1,0 +1,7 @@
+"id_azienda";"azienda";"id_servizio";"nome_servizio";"criticita_del_servizio";"id_fornitore";"fornitore";"partita_iva_fornitore";"tipologia_fornitore";"email_fornitore"
+1;"Ostracon S.p.A.";1;"Telecontrollo rete elettrica";"alta";1;"Robotics Systems S.r.l.";"02745687964";"manutenzione";"assistenza@roboticssystem.it"
+1;"Ostracon S.p.A.";1;"Telecontrollo rete elettrica";"alta";3;"NetFusion S.r.l.";"09279175379";"sicurezza gestita";"soc@netfusion.it"
+1;"Ostracon S.p.A.";1;"Telecontrollo rete elettrica";"alta";5;"Telecom Connect S.p.A.";"04357492432";"connettivita";"business@telecomconnect.it"
+1;"Ostracon S.p.A.";2;"Fatturazione e portale clienti";"media";2;"Cloud Trinity S.p.A.";"02732305741";"cloud e hosting";"supporto@cloudtrinity.it"
+1;"Ostracon S.p.A.";3;"Misura consumi (smart metering)";"alta";1;"Robotics Systems S.r.l.";"02745687964";"manutenzione";"assistenza@roboticssystem.it"
+1;"Ostracon S.p.A.";3;"Misura consumi (smart metering)";"alta";2;"Cloud Trinity S.p.A.";"02732305741";"cloud e hosting";"supporto@cloudtrinity.it"

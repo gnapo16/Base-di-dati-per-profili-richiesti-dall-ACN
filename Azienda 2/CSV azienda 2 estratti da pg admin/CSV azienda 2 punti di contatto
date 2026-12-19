@@ -1,0 +1,6 @@
+"id_azienda";"azienda";"tipo_contatto";"nominativo";"ruolo_o_tipologia";"email";"telefono"
+2;"Clinica San Giovanni S.p.A.";"responsabile interno";"Paolo Latini";"Responsabile sistemi informativi";"paolo.latini@clinicasangiovanni.it";"+39 02 1984280"
+2;"Clinica San Giovanni S.p.A.";"responsabile interno";"Roberta Carli";"Referente sicurezza";"roberta.carli@clinicasangiovanni.it";"+39 02 9264027"
+2;"Clinica San Giovanni S.p.A.";"fornitore";"Cloud Trinity S.p.A.";"cloud e hosting";"supporto@cloudtrinity.it";NULL
+2;"Clinica San Giovanni S.p.A.";"fornitore";"Medsystem S.r.l.";"software";"helpdesk@medsystem.it";NULL
+2;"Clinica San Giovanni S.p.A.";"fornitore";"Telecom Connect S.p.A.";"connettivita";"business@telecomconnect.it";NULL

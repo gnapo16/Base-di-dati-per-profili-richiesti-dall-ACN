@@ -1,0 +1,5 @@
+"id_azienda";"azienda";"id_servizio";"nome_servizio";"criticita_del_servizio";"id_fornitore";"fornitore";"partita_iva_fornitore";"tipologia_fornitore";"email_fornitore"
+3;"Elios S.r.l.";8;"Produzione e controllo linea";"alta";6;"Automation S.r.l.";"09462358365";"manutenzione";"service@automation.it"
+3;"Elios S.r.l.";9;"Gestione ordini e magazzino";"media";2;"Cloud Trinity S.p.A.";"02732305741";"cloud e hosting";"supporto@cloudtrinity.it"
+3;"Elios S.r.l.";9;"Gestione ordini e magazzino";"media";3;"NetFusion S.r.l.";"09279175379";"sicurezza gestita";"soc@netfusion.it"
+3;"Elios S.r.l.";10;"Presenza online";"bassa";2;"Cloud Trinity S.p.A.";"02732305741";"cloud e hosting";"supporto@cloudtrinity.it"

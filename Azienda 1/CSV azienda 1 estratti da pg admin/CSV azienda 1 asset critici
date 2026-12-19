@@ -1,0 +1,4 @@
+"id_azienda";"azienda";"id_asset";"nome_asset";"categoria_asset";"criticita_asset";"descrizione";"stato_asset";"responsabile";"email_responsabile"
+1;"Ostracon S.p.A.";1;"Server centrale";"hardware";"alta";"Server di supervisione e controllo della rete elettrica";"attivo";"Matteo Morelli";"matteo.morelli@ostracon.it"
+1;"Ostracon S.p.A.";2;"Rete e sottostazioni";"rete";"alta";"Rete di comunicazione tra centro di controllo e sottostazioni";"attivo";"Matteo Morelli";"matteo.morelli@ostracon.it"
+1;"Ostracon S.p.A.";3;"Database contatori";"dati";"alta";"Archivio delle letture dei contatori intelligenti";"attivo";"Andrea Lamanna";"andrea.lamanna@ostracon.it"

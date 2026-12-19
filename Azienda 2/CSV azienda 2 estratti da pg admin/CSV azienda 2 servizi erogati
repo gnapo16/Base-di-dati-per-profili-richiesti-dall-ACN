@@ -1,0 +1,4 @@
+"id_azienda";"azienda";"id_servizio";"nome_servizio";"categoria_servizio";"criticita_servizio";"stato_servizio";"descrizione";"responsabile";"n_asset";"n_fornitori"
+2;"Clinica San Giovanni S.p.A.";4;"Gestione cartelle cliniche";"clinico";"alta";"attivo";"Creazione e consultazione delle cartelle dei pazienti";"Paolo Latini";2;2
+2;"Clinica San Giovanni S.p.A.";5;"Refertazione e diagnostica per immagini";"clinico";"alta";"attivo";"Produzione e archiviazione di referti e immagini";"Paolo Latini";2;1
+2;"Clinica San Giovanni S.p.A.";6;"Prenotazioni online";"amministrativo";"media";"attivo";"Prenotazione di visite ed esami tramite web";"Roberta Carli";1;2

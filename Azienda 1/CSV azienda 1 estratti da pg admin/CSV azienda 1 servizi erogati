@@ -1,0 +1,4 @@
+"id_azienda";"azienda";"id_servizio";"nome_servizio";"categoria_servizio";"criticita_servizio";"stato_servizio";"descrizione";"responsabile";"n_asset";"n_fornitori"
+1;"Ostracon S.p.A.";1;"Telecontrollo rete elettrica";"operativo";"alta";"attivo";"Supervisione e comando a distanza della rete di distribuzione";"Matteo Morelli";2;3
+1;"Ostracon S.p.A.";2;"Fatturazione e portale clienti";"commerciale";"media";"attivo";"Emissione fatture e accesso clienti ai propri consumi";"Andrea Lamanna";2;1
+1;"Ostracon S.p.A.";3;"Misura consumi (smart metering)";"operativo";"alta";"attivo";"Raccolta e gestione delle letture dei contatori";"Andrea Lamanna";2;2
